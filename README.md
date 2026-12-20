@@ -1,16 +1,26 @@
-## Hi there 👋
+# Ziad Hassan
 
-<!--
-**ziadhassan834-gif/ziadhassan834-gif** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend developer in Egypt. I finished Route Academy's frontend diploma (React track) after a degree in physical education.
 
-Here are some ideas to get you started:
+My public work so far is vanilla JavaScript: API-driven apps, state handling, localStorage, responsive layouts.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Stack:** JavaScript (ES6+), React, HTML5, CSS3, Git, GitHub
+
+## Projects
+
+**NutriPlan**
+Food and nutrition planner. Recipe search from TheMealDB, product and barcode lookup via OpenFoodFacts, and a daily food log with calorie and macro targets.
+
+Live: https://ziadhassan834-gif.github.io/NutriPlan/
+Code: https://github.com/ziadhassan834-gif/NutriPlan
+
+**QuizMaster**
+Timed quiz game. Questions from Open Trivia DB, category and difficulty selection, scoring and results.
+
+Live: https://ziadhassan834-gif.github.io/QuizMaster/
+Code: https://github.com/ziadhassan834-gif/QuizMaster
+
+## Contact
+
+LinkedIn: https://www.linkedin.com/in/ziad-hassan-308b37221
+Email: ziadhassan834@gmail.com
